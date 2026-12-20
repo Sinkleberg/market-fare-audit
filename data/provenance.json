@@ -1,0 +1,52 @@
+{
+  "sources": [
+    {
+      "file": "fares.csv",
+      "retrieved_on": "2026-12-20",
+      "retrieved_utc": "2026-12-20T12:03:06+00:00",
+      "url": "https://data.transportation.gov/resource/4f3n-jbg2.csv?%24select=year%2Cquarter%2Ccitymarketid_1%2Ccitymarketid_2%2Ccity1%2Ccity2%2Cnsmiles%2Cpassengers%2Cfare%2Ccarrier_lg%2Clarge_ms%2Cfare_lg%2Ccarrier_low%2Clf_ms%2Cfare_low%2Ctable_1_flag&%24where=year+in+%282024%2C2025%29+and+quarter%3D1+and+%28citymarketid_1%3D30721+or+citymarketid_2%3D30721%29+and+nsmiles%3E%3D500+and+nsmiles%3C%3D999&%24order=year%2Ccitymarketid_1%2Ccitymarketid_2&%24limit=160",
+      "sha256": "d8b4bd365903cbe723c7989a236ce5e606bd8cd3b0ef3e9fa03ca722ff2f0bf0",
+      "rows": 28,
+      "rights": "Public Domain U.S. Government"
+    },
+    {
+      "file": "airports.csv",
+      "retrieved_on": "2026-12-20",
+      "retrieved_utc": "2026-12-20T12:03:06+00:00",
+      "url": "https://data.transportation.gov/resource/tfrh-tu9e.csv?%24select=year%2Cquarter%2Ccitymarketid_1%2Ccitymarketid_2%2Cairportid_1%2Cairportid_2%2Cairport_1%2Cairport_2%2Cnsmiles%2Cpassengers&%24where=year+in+%282024%2C2025%29+and+quarter%3D1+and+%28citymarketid_1%3D30721+or+citymarketid_2%3D30721%29+and+nsmiles%3E%3D500+and+nsmiles%3C%3D999&%24order=year%2Ccitymarketid_1%2Ccitymarketid_2%2Cairportid_1%2Cairportid_2&%24limit=400",
+      "sha256": "defeecfbb556ddff7bac4be38790904b9996932ce8a0372bdb1d4f9e524e2618",
+      "rows": 96,
+      "rights": "Public Domain U.S. Government"
+    },
+    {
+      "file": "markets.csv",
+      "retrieved_on": "2026-12-20",
+      "retrieved_utc": "2026-12-20T12:02:07+00:00",
+      "url": "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_PVgl_ZNexRg_VQ",
+      "sha256": "545b65adfe4aa1104301e9dc2a05efd50c9c74b545e7ab5ce29ca661bd09de7c",
+      "rows": 16,
+      "rights": "Factual U.S. DOT/BTS identifiers and labels only"
+    },
+    {
+      "file": "carriers.csv",
+      "retrieved_on": "2026-12-20",
+      "retrieved_utc": "2026-12-20T12:03:07+00:00",
+      "url": "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_haVdhR_PNeeVRef",
+      "sha256": "f0e9a73a883635f3742043a4b5857e2d2f91cca9dbe1af5b99416b8c68472524",
+      "rows": 7,
+      "rights": "Factual U.S. DOT/BTS identifiers and labels only"
+    }
+  ],
+  "pdf_spot_check_urls": {
+    "2024": "https://www.transportation.gov/sites/dot.gov/files/2024-07/Domestic%20Airline%20Fares%20Consumer%20Report%202024_Q1.pdf",
+    "2025": "https://www.transportation.gov/sites/dot.gov/files/2025-07/Domestic%20Airline%20Fares%20Consumer%20Report%202025_Q1.pdf"
+  },
+  "metadata": {
+    "table_1": "https://data.transportation.gov/api/views/4f3n-jbg2.json",
+    "table_1a": "https://data.transportation.gov/api/views/tfrh-tu9e.json",
+    "method": "https://www.transportation.gov/policy/aviation-policy/air-fare-information-consumers",
+    "license": "https://www.usa.gov/government-works",
+    "bts_lookups": "https://transtats.bts.gov/DatabaseInfo.asp?DB_URL=&QO_VQ=IMI",
+    "sample_transition": "https://data.bts.gov/stories/s/Air-Fares/gsyp-spgc"
+  }
+}

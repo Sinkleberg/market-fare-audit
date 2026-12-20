@@ -1,0 +1,34 @@
+{
+  "scope": {
+    "city_market": 30721,
+    "years": [
+      2024,
+      2025
+    ],
+    "quarter": 1,
+    "nonstop_miles": [
+      500,
+      999
+    ]
+  },
+  "matched": 13,
+  "held": 2,
+  "spreadsheet_formula_cells": 654,
+  "verified_workbook_cells": 214,
+  "pdf_report_checks": {
+    "rows": 8,
+    "fields": 72,
+    "decision_memo_links": 6
+  },
+  "dashboard_dimensions_px": [
+    2750,
+    1687
+  ],
+  "verification": "Workbook exported, reopened, formula values and mutants checked in Artifact Tool. No desktop Excel session.",
+  "artifact_sha256": {
+    "boston-airfare-audit.xlsx": "a22a3a4ff92018c8dedf2039b2fb4aeab97e825e228ddb09b93cfd8e36116f9c",
+    "boston-fare-memo.pdf": "86849e066507d85f2fb26fcf80cc1137e83cd26e96072c471f32c6f2c0cf6be3",
+    "dashboard.png": "05e6126aa23fb65bd27ea7de8a2e0b0f881fc82deee9a387adcf08fb9a83cb12",
+    "workbook-checks.json": "0d077307fb78d5e42c91cfe1961d08d94aa5b842f6984387c206c77e27a8d47c"
+  }
+}

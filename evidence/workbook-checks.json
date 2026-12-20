@@ -1,0 +1,23 @@
+{
+  "matched_markets": 13,
+  "held_markets": 2,
+  "calculated_cell_controls": 214,
+  "pdf_controls": 72,
+  "bound_formula_error_scan": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}",
+  "checked_worksheets": [
+    "Overview",
+    "Trends",
+    "Carrier roles",
+    "Airport scope",
+    "Checks",
+    "Fare rows",
+    "Lookups",
+    "Sources"
+  ],
+  "counterfactuals": [
+    "Same title, changed market ID holds",
+    "Duplicate period key holds",
+    "Restored key resumes comparison"
+  ],
+  "engine": "Artifact Tool authorship, recalc and saved XLSX reimport"
+}
